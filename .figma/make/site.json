@@ -1,0 +1,10 @@
+{
+  "description": "A welcoming landing page for a nonprofit organization, sharing its mission, initiatives, and ways for supporters to get involved or contribute.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
